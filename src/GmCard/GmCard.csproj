@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- 本机验证用 net11；生产可改为 net48 / net8.0，代码未使用高版本专属 API -->
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>GmCard</AssemblyName>
+    <RootNamespace>GmCard</RootNamespace>
+  </PropertyGroup>
+
+</Project>

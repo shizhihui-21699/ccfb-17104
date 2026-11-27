@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>GmCard.Stress</AssemblyName>
+    <RootNamespace>GmCard.Stress</RootNamespace>
+    <!--
+      关闭分层编译/PGO，使压力程序一启动就走优化后的 JIT，
+      局部变量生命周期被最大化压缩——模拟生产 Release 行为，
+      这正是 Debug 下复现不出终结器提前关闭的原因。
+    -->
+    <TieredCompilation>false</TieredCompilation>
+    <TieredPGO>false</TieredPGO>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\GmCard\GmCard.csproj" />
+  </ItemGroup>
+
+</Project>

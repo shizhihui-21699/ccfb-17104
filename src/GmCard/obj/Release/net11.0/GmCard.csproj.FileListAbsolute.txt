@@ -1,0 +1,13 @@
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.AssemblyInfoInputs.cache
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.AssemblyInfo.cs
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.csproj.CoreCompileInputs.cache
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.sourcelink.json
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/bin/Release/net11.0/GmCard.deps.json
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/bin/Release/net11.0/GmCard.dll
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/bin/Release/net11.0/GmCard.pdb
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.dll
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/refint/GmCard.dll
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.pdb
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/ref/GmCard.dll
+/Users/shizhihui/ccfb/runs/17104/workspace/src/GmCard/obj/Release/net11.0/GmCard.csproj.Up2Date
